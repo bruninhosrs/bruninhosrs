@@ -11,7 +11,6 @@ Tenho me especializado em tecnologias como HTML, CSS, JavaScript, React e TypeSc
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigues-silva-bruno/)
 [![Frontend Mentor](https://img.shields.io/badge/Frontendmentor-FFFFFF?style=for-the-badge&logo=frontendmentor&logoColor=blue)](https://www.frontendmentor.io/profile/bruninhosrs)
 [![GitbHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bruninhosrs)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511972420186)
 
 ---
 
@@ -26,6 +25,7 @@ Tenho me especializado em tecnologias como HTML, CSS, JavaScript, React e TypeSc
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
 />
+    
 <img 
     float="left" 
     alt="CSS"
@@ -34,6 +34,7 @@ Tenho me especializado em tecnologias como HTML, CSS, JavaScript, React e TypeSc
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
 />
+
 <img
     float="left" 
     alt="JS"
@@ -42,6 +43,7 @@ Tenho me especializado em tecnologias como HTML, CSS, JavaScript, React e TypeSc
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
 />
+
 <img 
     float="left" 
     alt="JS"
@@ -50,6 +52,7 @@ Tenho me especializado em tecnologias como HTML, CSS, JavaScript, React e TypeSc
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
 />
+
 <img 
     float="left" 
     alt="ReactJS"
@@ -58,6 +61,7 @@ Tenho me especializado em tecnologias como HTML, CSS, JavaScript, React e TypeSc
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
 />
+
 <img 
     float="left" 
     alt="MySQL"
@@ -66,10 +70,5 @@ Tenho me especializado em tecnologias como HTML, CSS, JavaScript, React e TypeSc
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg"
 />
+
 </div>
-
----
-
-### Estatísticas 📊
-
-![Bruno GitHub stats](https://github-readme-stats.vercel.app/api?username=bruninhosrs&show_icons=true&theme=tokyonight)
