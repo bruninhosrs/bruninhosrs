@@ -24,8 +24,7 @@ Tenho me especializado em tecnologias como HTML, CSS, JavaScript, React e TypeSc
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-    
+/> 
 <img 
     float="left" 
     alt="CSS"
@@ -34,7 +33,6 @@ Tenho me especializado em tecnologias como HTML, CSS, JavaScript, React e TypeSc
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
 />
-
 <img
     float="left" 
     alt="JS"
@@ -43,7 +41,6 @@ Tenho me especializado em tecnologias como HTML, CSS, JavaScript, React e TypeSc
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
 />
-
 <img 
     float="left" 
     alt="JS"
@@ -52,7 +49,6 @@ Tenho me especializado em tecnologias como HTML, CSS, JavaScript, React e TypeSc
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
 />
-
 <img 
     float="left" 
     alt="ReactJS"
@@ -61,7 +57,6 @@ Tenho me especializado em tecnologias como HTML, CSS, JavaScript, React e TypeSc
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
 />
-
 <img 
     float="left" 
     alt="MySQL"
