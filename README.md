@@ -8,7 +8,6 @@ Tenho me especializado em tecnologias como HTML, CSS, JavaScript, React e TypeSc
 
 ### Redes sociais:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigues-silva-bruno/)
 [![Frontend Mentor](https://img.shields.io/badge/Frontendmentor-FFFFFF?style=for-the-badge&logo=frontendmentor&logoColor=blue)](https://www.frontendmentor.io/profile/bruninhosrs)
 [![GitbHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bruninhosrs)
 
