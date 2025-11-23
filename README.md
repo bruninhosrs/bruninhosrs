@@ -1,10 +1,10 @@
-# Bruno Rodrigues | `Desenvolvedor Front-End` 👨🏻‍💻
+# Bruno Rodrigues | `Desenvolvedor de Software` 👨🏻‍💻
 
 ### Sobre mim
 
-Me chamo Bruno Rodrigues, tenho 24 anos e sou natural de São Paulo. Concluí o ensino médio no UNASP, com o curso técnico em informática. Atualmente, estou cursando Bacharel em Ciência da Computação na UAM e tirei certificação em Frontend pela Udemy. Atuo no mercado de TI há cerca de dois (2) anos, período no qual desenvolvi habilidades técnicas e comportamentais. Atualmente, foco minha carreira na área de `<desenvolvimento front-end>`.
+Me chamo Bruno Rodrigues, tenho 24 anos e sou natural de São Paulo. Concluí o ensino médio no UNASP, com o curso técnico em informática. Atualmente, estou cursando Bacharel em Ciência da Computação na UAM e tirei certificação em Frontend pela Udemy. Atuo no mercado de TI há cerca de dois (2) anos, período no qual desenvolvi habilidades técnicas e comportamentais. Atualmente, foco minha carreira na área de `<desenvolvimento software>`.
 
-Tenho me especializado em tecnologias como HTML, CSS, JavaScript, React e TypeScript
+Tenho me especializado em tecnologias como HTML, CSS, JavaScript, TypeScript, Vite.js, React e Node.js.
 
 ### Redes sociais:
 
