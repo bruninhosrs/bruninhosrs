@@ -1,4 +1,4 @@
-# Olá, eu sou o [Seu Nome] 👋
+# Olá, eu sou o Bruno Rodrigues 👋
 
 **Desenvolvedor em formação, com foco em Java** | Atuo com suporte técnico
 
