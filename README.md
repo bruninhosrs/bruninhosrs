@@ -1,5 +1,7 @@
 # Olá, eu sou o Bruno Rodrigues 👋
 
+[![Apresentação animada](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2F81F7&width=500&lines=Desenvolvedor+em+forma%C3%A7%C3%A3o;Estudando+Java+e+POO;Atuo+com+suporte+t%C3%A9cnico)](https://github.com/bruninhosrs)
+
 **Desenvolvedor em formação, com foco em Java** | Atuo com suporte técnico
 
 Trabalho com suporte técnico e estou construindo minha transição para o desenvolvimento de software. Tenho base em lógica de programação, experiência de estudo com tecnologias web e hoje me aprofundo em Java e Programação Orientada a Objetos.
@@ -26,6 +28,10 @@ Trabalho com suporte técnico e estou construindo minha transição para o desen
 
 - Diagnóstico e resolução de problemas
 - Comunicação com usuários e entendimento do que eles precisam
+
+## 📊 Meu GitHub
+
+![Sequência de contribuições](https://streak-stats.demolab.com?user=bruninhosrs&theme=tokyonight&locale=pt_BR)
 
 ## 📫 Contato
 
